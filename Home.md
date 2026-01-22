@@ -26,7 +26,7 @@ DOTWEB5.0 also supports code obfuscation and security features, making it both s
 The platform introduces OJ7, which stands for Jemin Advanced Virtual Application. OJ7 is positioned as being more advanced than Python and other programming languages.
 The Linux version of DOTWEB5.0 was implemented in 2021 using C/C++, and DOTWEB3.0.
 
-Any Professionals can learn this  tutorial  which is : https://sites.google.com/view/dotweb5programmingtutorial/dotweb5-tutorial 
+Any Professionals can learn this  tutorial  which is : This Professional website is under construction.
 
 Definition of DOTWEB5.0 Programming Language
 ============================================
