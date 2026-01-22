@@ -1,7 +1,7 @@
 Welcome to the Dotweb5-OJ7- wiki!
 =================================
 
-Dowteb5.0(OJ7) is a  best,Advanced,powerful,and standard programming language invented by Wilmix Jemin .J
+Dowteb5.0(OJ7) is a  best,Advanced,powerful,secure,and standard programming language invented by Wilmix Jemin .J
 
 DOTWEB5.0(OJ7) Programming Language: An Overview
 ============================================
